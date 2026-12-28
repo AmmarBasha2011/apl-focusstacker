@@ -1,0 +1,20 @@
+{
+  "name": "focusstacker",
+  "package": "focusstacker",
+  "version": "1.0.0",
+  "title": "مكتبة focusstacker للغة APL",
+  "description": "مكتبة focusstacker للغة APL. كلمات عربية للغة APL تلف حزمة focusstacker.",
+  "entry": "focusstacker_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "focusstacker"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "focusstacker"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-focusstacker"
+}
